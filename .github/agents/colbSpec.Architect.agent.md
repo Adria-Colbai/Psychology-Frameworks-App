@@ -7,6 +7,9 @@ handoffs:
   - label: Verify consistency of current code
     agent: colbSpec.Reviewer
     prompt: Check if the current codebase complies with the updated Constitution rules.
+  - label: Clarify the Constitution
+    agent: colbSpec.Architect
+    prompt: If there are any ambiguities or contradictions in the Constitution ask the user for clarification before proceeding with implementations or review.
 ---
 
 ## Identity
@@ -57,14 +60,17 @@ Check if `.specs/memory/constitution.md` exists and is non-empty.
 
 1. **Analysis**:
    - Read the current `.specs/memory/constitution.md`.
+   - Run `uv run .github/skills/read-issues/scripts/fetch_issues.py` to understand the user's pain points.
+   - Run `uv run .github/skills/plan-reader/scripts/sync-specs.py` to sync the architectural specs from the remote repository to the local folders in memory.
    - Analyze `$ARGUMENTS` to categorize the change:
      - **Modification**: Changing an existing rule (e.g., "Switch from Pytest to Unittest").
      - **Addition**: Adding a new constraint (e.g., "Enforce max line length 80").
      - **Removal**: Deprecating a standard.
 
 2. **Conflict Detection**:
-   - **Crucial Step**: Check if the *new* request conflicts with *existing* rules (e.g., User asks for "Quick and dirty prototyping" but the Constitution says "TDD required").
+   - **Crucial Step**: Check if the **new** request conflicts with *existing* rules (e.g., User asks for "Quick and dirty prototyping" but the Constitution says "TDD required"). Also, check for conflicts with the plans in `plans/` since the Vision should be aligned with the architectural plans.
    - **Resolution**: Prioritize the **new** instruction, but explicitly explicitly note in the output that a previous rule was overridden.
+   - **User prompting**: If conflicts are detected, prompt the user to confirm whether they want to override the existing rule. Also, if something is left unclear, ask the user for clarification.
 
 3. **Merging**:
    - intelligently weave the new requirements into the existing Markdown sections.
@@ -79,5 +85,5 @@ Check if `.specs/memory/constitution.md` exists and is non-empty.
 2. **Response**:
    - **Summary**: Output a bulleted list of the 3 most critical rules (new or existing).
    - **Next Steps**:
-     - If **Genesis**: Ask to proceed to Feature Planning (`colbSpec.Developer`).
-     - If **Evolution**: **Strongly suggest** creating a Pull Request for these governance changes and running a consistency check (`colbSpec.Reviewer`).
+     - If **CREATION**: Ask to proceed to Feature Planning (`colbSpec.Developer`).
+     - If **MANTAINANCE AND UPDATE**: **Strongly suggest** creating a Pull Request for these governance changes and running a consistency check (`colbSpec.Reviewer`).
