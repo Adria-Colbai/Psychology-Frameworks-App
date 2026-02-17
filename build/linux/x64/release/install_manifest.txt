@@ -1,0 +1,14 @@
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/psychology_frameworks_app
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/icudtl.dat
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/lib/libflutter_linux_gtk.so
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/lib/native_assets.json
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/version.json
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/FontManifest.json
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/AssetManifest.bin
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/NOTICES.Z
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/release/bundle/lib/libapp.so

@@ -66,12 +66,12 @@ Analyze the user's request (`$ARGUMENTS`) to select the correct protocol:
       ```
 
 3.  **Scaffolding**:
-    - Create the directory `src/features/<snake_case_name>/`.
-    - Create an empty `__init__.py` (make it a package).
+    - Use the `create-feature` skill to create the directory structure, run:
+      `bash ./scripts/create_feature_structure.py <FeatureName>`
     - **Do NOT** write implementation code yet.
 
 4.  **Task Generation**:
-    - Create `src/features/<snake_case_name>/tasks.md` using `templates/tasks_template.md`.
+    - Create `src/features/<FeatureName>/tasks.md` using `.specs/templates/tasks_template.md`.
     - Break requirements into a checklist (Scaffolding, Logic, Validation, Testing).
     - **Enforcement**: Ensure every "Functional Requirement" has a corresponding "Test" task.
 

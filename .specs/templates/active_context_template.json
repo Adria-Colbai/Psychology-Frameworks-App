@@ -1,6 +1,5 @@
 {
-  "active_feature_name": "[Name of the feature currently being worked on]",
-  "feature_folder_path": "src/features/[snake_case_feature_name]",
-  "start_date": "YYYY-MM-DD",
+  "active_feature_name": "<Name>",
+  "feature_folder_path": "src/features/<snake_case>",
   "status": "planning"
 }
