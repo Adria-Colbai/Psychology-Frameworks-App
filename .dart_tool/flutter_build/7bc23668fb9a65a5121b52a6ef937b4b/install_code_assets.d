@@ -1,0 +1,1 @@
+ /home/adria/COLBAI/TFG/AppCreationTrials/Psychology-Frameworks-App/.dart_tool/flutter_build/7bc23668fb9a65a5121b52a6ef937b4b/native_assets.json: 

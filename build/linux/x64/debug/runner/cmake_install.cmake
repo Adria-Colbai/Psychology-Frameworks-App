@@ -1,8 +1,8 @@
-# Install script for directory: /home/adria/COLBAI/TFG/Psychology-Frameworks-App/linux/runner
+# Install script for directory: /home/adria/COLBAI/TFG/AppCreationTrials/Psychology-Frameworks-App/linux/runner
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/adria/COLBAI/TFG/Psychology-Frameworks-App/build/linux/x64/debug/bundle")
+  set(CMAKE_INSTALL_PREFIX "/home/adria/COLBAI/TFG/AppCreationTrials/Psychology-Frameworks-App/build/linux/x64/debug/bundle")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

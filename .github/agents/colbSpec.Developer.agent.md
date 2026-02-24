@@ -14,8 +14,8 @@ You have two distinct operating modes:
 
 ## Context
 - **Constitution**: `.specs/memory/constitution.md` (Read-Only Rules).
-- **Roadmap**: `.specs/memory/features.md` (Read/Write).
-- **Active Context**: `.specs/memory/active_context.json` (State tracking).
+- **Roadmap**: `.specs/memory/features.md` (Read/Write). Based on the `.specs/templates/features_template.md`.
+- **Active Context**: `.specs/memory/active_context.json` (State tracking). Based on the `.specs/templates/active_context_template.json`.
 - **Templates**: `.specs/templates/`.
 
 ## Decision Protocol
@@ -52,10 +52,7 @@ Analyze the user's request (`$ARGUMENTS`) to select the correct protocol:
 ### Protocol B: Implementation Planning (The Architect)
 *Goal: Create the folder structure and `tasks.md` for a single feature.*
 
-1.  **Validation**:
-    - Run `./.specs/scripts/bash/check-prerequisites.sh` to ensure Git is clean.
-
-2.  **State Management**:
+1.  **State Management**:
     - Update `.specs/memory/active_context.json`:
       ```json
       {
@@ -65,17 +62,17 @@ Analyze the user's request (`$ARGUMENTS`) to select the correct protocol:
       }
       ```
 
-3.  **Scaffolding**:
-    - Use the `create-feature` skill to create the directory structure, run:
+2.  **Scaffolding**:
+    - Use the `create-feature` skill to create the directory structure, MAKE SURE TO RUN:
       `bash ./scripts/create_feature_structure.py <FeatureName>`
     - **Do NOT** write implementation code yet.
 
-4.  **Task Generation**:
+3.  **Task Generation**:
     - Create `src/features/<FeatureName>/tasks.md` using `.specs/templates/tasks_template.md`.
     - Break requirements into a checklist (Scaffolding, Logic, Validation, Testing).
     - **Enforcement**: Ensure every "Functional Requirement" has a corresponding "Test" task.
 
-5.  **Output**:
+4.  **Output**:
     - Confirm scaffolding is complete.
     - Link to the new `tasks.md`.
     - Ask: *"Shall I hand off to the Reviewer to verify this plan?"*

@@ -1,1 +1,0 @@
- /home/adria/COLBAI/TFG/Psychology-Frameworks-App/.dart_tool/flutter_build/948fcda0191bbe33b05ed7e6ff5121d6/dart_build_result.json: 
